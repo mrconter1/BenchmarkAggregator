@@ -1,7 +1,7 @@
 # BenchmarkAggregator 🚀
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/yourusername/benchmarkaggregator/issues)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/mrconter1/BenchmarkAggregator/issues)
 
 Rigorous, unbiased, and scalable LLM evaluations across diverse AI benchmarks, from GPQA Diamond to Chatbot Arena, testing all major models equally.
 
@@ -48,6 +48,18 @@ For detailed scores across all benchmarks, visit our [leaderboard](https://bench
 9. [MGSM](https://huggingface.co/datasets/juletxara/mgsm) 
 
 📖 [Learn more about each benchmark on our website](https://benchmark-aggregator-lvss.vercel.app/)
+
+## Running
+
+Requires Python 3 and an [OpenRouter](https://openrouter.ai/) API key. There is no requirements file; install the packages the code imports:
+
+```
+pip install openai aiolimiter huggingface_hub aiofiles aiohttp GitPython numpy pandas tqdm
+export OPENROUTER_API_KEY='your-openrouter-api-key'
+python main.py
+```
+
+The models, benchmarks and samples per benchmark are set in `main.py`. Each benchmark lives in `benchmarks/` as a subclass of `BaseBenchmark`. The scores above are from runs in August 2024.
 
 ## 🤔 FAQ
 
